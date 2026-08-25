@@ -1,0 +1,55 @@
+{
+  "name": "@peerbits/audit-logger",
+  "version": "1.0.0",
+  "description": "Structured, tamper-evident-friendly audit events for healthcare systems",
+  "license": "Apache-2.0",
+  "author": "PeerbitsSolution",
+  "homepage": "https://github.com/PeerbitsSolution/audit-logger#readme",
+  "bugs": { "url": "https://github.com/PeerbitsSolution/audit-logger/issues" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PeerbitsSolution/audit-logger.git"
+  },
+  "keywords": [
+    "hipaa",
+    "audit-logging",
+    "compliance",
+    "healthcare",
+    "typescript",
+    "tamper-evident",
+    "audit-trail",
+    "security"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "docs", "README.md", "LICENSE", "CHANGELOG.md"],
+  "sideEffects": false,
+  "publishConfig": { "access": "public" },
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "node --input-type=module -e \"import('node:fs').then(({rmSync})=>rmSync('dist',{recursive:true,force:true}))\"",
+    "lint": "eslint . --max-warnings=0",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.eslint.json --noEmit",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "check": "npm run lint && npm run typecheck && npm run test:coverage && npm run build",
+    "prepack": "npm run clean && npm run check"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@types/node": "^22.10.0",
+    "@vitest/coverage-v8": "^3.2.6",
+    "eslint": "^9.0.0",
+    "typescript": "^5.5.0",
+    "typescript-eslint": "^8.0.0",
+    "vitest": "^3.2.6"
+  }
+}

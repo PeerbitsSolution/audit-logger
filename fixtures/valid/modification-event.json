@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0",
+  "actor": "actor-01HZX9",
+  "action": "update",
+  "resource": { "type": "Observation", "id": "resource-01JAA4" },
+  "timestamp": "2026-08-25T06:32:00.000Z",
+  "outcome": "success",
+  "context": { "changedFields": ["status", "component[0].code"] }
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0",
+  "actor": "actor-02KLM7",
+  "action": "export",
+  "resource": { "type": "DocumentReference", "id": "resource-02BBQ8" },
+  "timestamp": "2026-08-25T06:31:00.000Z",
+  "outcome": "success",
+  "context": { "reasonCode": "patient-request", "correlationId": "request-11FDE2" }
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0",
+  "actor": "actor-unknown-01",
+  "action": "read",
+  "resource": { "type": "Authentication", "id": "session-09QWE4" },
+  "timestamp": "2026-08-25T06:33:00.000Z",
+  "outcome": "failure",
+  "context": {
+    "reasonCode": "authentication-failed",
+    "sessionId": "session-09QWE4",
+    "source": "gateway-2"
+  }
+}

@@ -1,0 +1,12 @@
+# Global ownership
+*                              @PeerbitsSolution/healthtech-oss
+
+# Security- and compatibility-sensitive surfaces
+/src/types.ts                  @PeerbitsSolution/healthtech-oss
+/src/validate.ts               @PeerbitsSolution/healthtech-oss
+/src/hash-chain.ts             @PeerbitsSolution/healthtech-oss
+/src/sinks/                    @PeerbitsSolution/healthtech-oss
+/fixtures/                     @PeerbitsSolution/healthtech-oss
+/docs/PRODUCTION_SINK_GUIDE.md @PeerbitsSolution/healthtech-oss
+/README.md                     @PeerbitsSolution/healthtech-oss
+/SECURITY.md                   @PeerbitsSolution/healthtech-oss
